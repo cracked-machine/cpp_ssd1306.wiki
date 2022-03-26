@@ -1,3 +1,4 @@
+SSD1306 datasheet can be found [here](https://cdn-shop.adafruit.com/datasheets/SSD1306.pdf)
 
 ### Design
 
